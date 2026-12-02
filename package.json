@@ -1,0 +1,16 @@
+{
+  "name": "perplexity-search-migration-specstream",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test node/test.mjs"
+  },
+  "dependencies": {
+    "@perplexity-ai/perplexity_ai": "^0.45.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
